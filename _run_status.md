@@ -1,8 +1,10 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-11-29 03:05:04
+- **Timestamp:** 2026-11-30 03:05:06
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+- **Status:** STALE SOURCE — file unchanged 4.8d (last 2026-11-25 09:00:12) + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+
+> ⚠️ **STALE SOURCE FILE** — the master workbook has not changed in 4.8 days (last modified 2026-11-25 09:00:12, threshold 4d). The export reads the locally-synced copy; if OneDrive sync-down is stalled the published calendars may be out of date. See `_HEADER_ALERTS.txt`.
 
 ## Header resolution counts
 
