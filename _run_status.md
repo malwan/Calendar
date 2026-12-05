@@ -1,6 +1,6 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-04 03:05:04
+- **Timestamp:** 2026-12-05 03:05:04
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
 - **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
@@ -20,10 +20,10 @@
 |---|---|
 | Atzenhoefer | 445 |
 | Brochtrup | 280 |
-| Fabry | 447 |
+| Fabry | 446 |
 | Hanrahan | 419 |
-| Iqbal | 493 |
-| Janus | 395 |
+| Iqbal | 490 |
+| Janus | 397 |
 | Kashyap | 493 |
 | Kohl | 140 |
 | Marin | 1 |
@@ -36,7 +36,7 @@
 | Ortman | 280 |
 | Povlich | 300 |
 | Schaeve | 278 |
-| **MasterSchedule** | 3573 |
+| **MasterSchedule** | 3572 |
 
 Total leave/vacation events (across all sheets): 154
 Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 128
