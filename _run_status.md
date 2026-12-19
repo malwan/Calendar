@@ -1,8 +1,12 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-18 03:05:24
+- **Timestamp:** 2026-12-19 03:05:26
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+- **Status:** NEW PROVIDER(S) DISCOVERED: Ab-fmlh, Js-fmlh, Rm-fmlh + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+
+> 🆕 **New provider discovered:** Ab-fmlh — first seen 2027-03-22 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ab-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Js-fmlh — first seen 2027-03-29 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Js-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Rm-fmlh — first seen 2027-04-05 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Rm-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
 
 ## Header resolution counts
 
@@ -18,24 +22,27 @@
 
 | Calendar | Events |
 |---|---|
+| Ab-fmlh | 4 |
 | Atzenhoefer | 447 |
-| Brochtrup | 280 |
+| Brochtrup | 276 |
 | Fabry | 444 |
 | Hanrahan | 420 |
 | Iqbal | 488 |
 | Janus | 404 |
+| Js-fmlh | 4 |
 | Kashyap | 487 |
 | Kohl | 140 |
 | Marin | 1 |
 | Marmer | 456 |
 | Martin | 382 |
 | Mauer | 0 |
-| Maurer | 272 |
+| Maurer | 269 |
 | Novak | 276 |
 | Organ | 80 |
 | Ortman | 280 |
-| Povlich | 300 |
-| Schaeve | 278 |
+| Povlich | 295 |
+| Rm-fmlh | 4 |
+| Schaeve | 274 |
 | **MasterSchedule** | 3569 |
 
 Total leave/vacation events (across all sheets): 157
@@ -58,9 +65,12 @@ hardcoded provider (own .ics + master inclusion).
 
 | Provider | Leave initials | First seen | First context |
 |---|---|---|---|
+| Ab-fmlh | *(not linked)* | 2027-03-22 | Jan-June 2027 / APP 7 AM |
+| Js-fmlh | *(not linked)* | 2027-03-29 | Jan-June 2027 / APP 7 AM |
 | Kohl | *(not linked)* | 2027-01-04 | Jan-June 2027 / CMH Clinic APP1 AM |
 | Marin | *(not linked)* | 2027-07-01 | July-Dec 2027 / CATH PM |
 | Mauer | *(not linked)* | 2027-02-18 | Jan-June 2027 / APP 7 |
+| Rm-fmlh | *(not linked)* | 2027-04-05 | Jan-June 2027 / APP 7 AM |
 
 ## Work header details
 
