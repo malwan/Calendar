@@ -1,12 +1,13 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-19 03:05:26
+- **Timestamp:** 2026-12-20 03:05:26
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** NEW PROVIDER(S) DISCOVERED: Ab-fmlh, Js-fmlh, Rm-fmlh + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+- **Status:** NEW PROVIDER(S) DISCOVERED: Mp-fmlh, Ik-fmlh, Bn-fmlh, Ko-fmlh + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
-> 🆕 **New provider discovered:** Ab-fmlh — first seen 2027-03-22 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ab-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
-> 🆕 **New provider discovered:** Js-fmlh — first seen 2027-03-29 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Js-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
-> 🆕 **New provider discovered:** Rm-fmlh — first seen 2027-04-05 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Rm-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Mp-fmlh — first seen 2027-04-19 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Mp-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Ik-fmlh — first seen 2027-04-26 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ik-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Bn-fmlh — first seen 2027-05-10 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Bn-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+> 🆕 **New provider discovered:** Ko-fmlh — first seen 2027-06-01 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ko-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
 
 ## Header resolution counts
 
@@ -22,27 +23,31 @@
 
 | Calendar | Events |
 |---|---|
-| Ab-fmlh | 4 |
+| Ab-fmlh | 8 |
 | Atzenhoefer | 447 |
-| Brochtrup | 276 |
+| Bn-fmlh | 8 |
+| Brochtrup | 272 |
 | Fabry | 444 |
 | Hanrahan | 420 |
+| Ik-fmlh | 8 |
 | Iqbal | 488 |
 | Janus | 404 |
-| Js-fmlh | 4 |
+| Js-fmlh | 8 |
 | Kashyap | 487 |
-| Kohl | 140 |
+| Ko-fmlh | 3 |
+| Kohl | 118 |
 | Marin | 1 |
 | Marmer | 456 |
 | Martin | 382 |
 | Mauer | 0 |
-| Maurer | 269 |
-| Novak | 276 |
+| Maurer | 265 |
+| Mp-fmlh | 8 |
+| Novak | 270 |
 | Organ | 80 |
-| Ortman | 280 |
-| Povlich | 295 |
-| Rm-fmlh | 4 |
-| Schaeve | 274 |
+| Ortman | 274 |
+| Povlich | 291 |
+| Rm-fmlh | 8 |
+| Schaeve | 272 |
 | **MasterSchedule** | 3569 |
 
 Total leave/vacation events (across all sheets): 157
@@ -66,10 +71,14 @@ hardcoded provider (own .ics + master inclusion).
 | Provider | Leave initials | First seen | First context |
 |---|---|---|---|
 | Ab-fmlh | *(not linked)* | 2027-03-22 | Jan-June 2027 / APP 7 AM |
+| Bn-fmlh | *(not linked)* | 2027-05-10 | Jan-June 2027 / APP 7 AM |
+| Ik-fmlh | *(not linked)* | 2027-04-26 | Jan-June 2027 / APP 7 AM |
 | Js-fmlh | *(not linked)* | 2027-03-29 | Jan-June 2027 / APP 7 AM |
+| Ko-fmlh | *(not linked)* | 2027-06-01 | Jan-June 2027 / APP 7 AM |
 | Kohl | *(not linked)* | 2027-01-04 | Jan-June 2027 / CMH Clinic APP1 AM |
 | Marin | *(not linked)* | 2027-07-01 | July-Dec 2027 / CATH PM |
 | Mauer | *(not linked)* | 2027-02-18 | Jan-June 2027 / APP 7 |
+| Mp-fmlh | *(not linked)* | 2027-04-19 | Jan-June 2027 / APP 7 AM |
 | Rm-fmlh | *(not linked)* | 2027-04-05 | Jan-June 2027 / APP 7 AM |
 
 ## Work header details
