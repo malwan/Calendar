@@ -1,13 +1,8 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-20 03:05:26
+- **Timestamp:** 2026-12-21 03:05:23
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** NEW PROVIDER(S) DISCOVERED: Mp-fmlh, Ik-fmlh, Bn-fmlh, Ko-fmlh + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
-
-> 🆕 **New provider discovered:** Mp-fmlh — first seen 2027-04-19 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Mp-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
-> 🆕 **New provider discovered:** Ik-fmlh — first seen 2027-04-26 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ik-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
-> 🆕 **New provider discovered:** Bn-fmlh — first seen 2027-05-10 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Bn-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
-> 🆕 **New provider discovered:** Ko-fmlh — first seen 2027-06-01 ([Jan-June 2027] column 'APP 7 AM'). Calendar `Ko-fmlh.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
+- **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
 ## Header resolution counts
 
