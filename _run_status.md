@@ -1,6 +1,6 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-21 03:05:23
+- **Timestamp:** 2026-12-22 03:05:24
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
 - **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
@@ -25,7 +25,7 @@
 | Fabry | 444 |
 | Hanrahan | 420 |
 | Ik-fmlh | 8 |
-| Iqbal | 488 |
+| Iqbal | 487 |
 | Janus | 404 |
 | Js-fmlh | 8 |
 | Kashyap | 487 |
@@ -45,7 +45,7 @@
 | Schaeve | 272 |
 | **MasterSchedule** | 3569 |
 
-Total leave/vacation events (across all sheets): 157
+Total leave/vacation events (across all sheets): 156
 Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 128
 
 ## Long call weekend (LCW) row issues
