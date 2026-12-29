@@ -1,6 +1,6 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-28 03:05:24
+- **Timestamp:** 2026-12-29 03:05:23
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
 - **Status:** 1 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
@@ -23,16 +23,16 @@
 | Bn-fmlh | 8 |
 | Brochtrup | 272 |
 | Fabry | 445 |
-| Hanrahan | 419 |
+| Hanrahan | 418 |
 | Ik-fmlh | 8 |
 | Iqbal | 487 |
-| Janus | 405 |
+| Janus | 404 |
 | Js-fmlh | 8 |
-| Kashyap | 487 |
+| Kashyap | 488 |
 | Ko-fmlh | 3 |
 | Kohl | 118 |
 | Marin | 1 |
-| Marmer | 456 |
+| Marmer | 457 |
 | Martin | 382 |
 | Mauer | 0 |
 | Maurer | 265 |
