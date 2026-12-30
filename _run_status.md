@@ -1,6 +1,6 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-29 03:05:23
+- **Timestamp:** 2026-12-30 03:05:23
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
 - **Status:** 1 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
@@ -22,30 +22,30 @@
 | Atzenhoefer | 447 |
 | Bn-fmlh | 8 |
 | Brochtrup | 272 |
-| Fabry | 445 |
+| Fabry | 446 |
 | Hanrahan | 418 |
 | Ik-fmlh | 8 |
-| Iqbal | 487 |
+| Iqbal | 488 |
 | Janus | 404 |
 | Js-fmlh | 8 |
-| Kashyap | 488 |
+| Kashyap | 486 |
 | Ko-fmlh | 3 |
 | Kohl | 118 |
 | Marin | 1 |
 | Marmer | 457 |
 | Martin | 382 |
 | Mauer | 0 |
-| Maurer | 265 |
+| Maurer | 264 |
 | Mp-fmlh | 8 |
-| Novak | 270 |
+| Novak | 269 |
 | Organ | 80 |
 | Ortman | 274 |
-| Povlich | 291 |
+| Povlich | 296 |
 | Rm-fmlh | 8 |
-| Schaeve | 272 |
-| **MasterSchedule** | 3569 |
+| Schaeve | 270 |
+| **MasterSchedule** | 3559 |
 
-Total leave/vacation events (across all sheets): 156
+Total leave/vacation events (across all sheets): 155
 Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 129
 
 ## Long call weekend (LCW) row issues
