@@ -1,6 +1,6 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-30 03:05:23
+- **Timestamp:** 2026-12-31 03:05:24
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
 - **Status:** 1 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
@@ -43,7 +43,7 @@
 | Povlich | 296 |
 | Rm-fmlh | 8 |
 | Schaeve | 270 |
-| **MasterSchedule** | 3559 |
+| **MasterSchedule** | 3569 |
 
 Total leave/vacation events (across all sheets): 155
 Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 129
