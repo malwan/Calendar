@@ -1,8 +1,8 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2026-12-31 03:05:24
+- **Timestamp:** 2027-01-01 03:05:53
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** 1 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+- **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
 
 ## Header resolution counts
 
@@ -26,7 +26,7 @@
 | Hanrahan | 418 |
 | Ik-fmlh | 8 |
 | Iqbal | 488 |
-| Janus | 404 |
+| Janus | 403 |
 | Js-fmlh | 8 |
 | Kashyap | 486 |
 | Ko-fmlh | 3 |
@@ -46,7 +46,7 @@
 | **MasterSchedule** | 3569 |
 
 Total leave/vacation events (across all sheets): 155
-Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 129
+Total "-OFF- Long Call Weekend" events (across all sheets, deduped): 128
 
 ## Long call weekend (LCW) row issues
 
@@ -55,6 +55,7 @@ into an OFF day cleanly. Rows listed as DROPPED produced no event.
 
 | Sheet | Row | Issue | Detail |
 |---|---|---|---|
+| Jan-June 2027 | 26 | no date in the row below the LCW row | row 27 column B is empty or not a date — OFF day DROPPED |
 | Jan-June 2028 | 6 | empty provider cell in column D | week of 2027-12-27 — no OFF event created |
 
 ## Dynamic provider roster (provider_registry.json)
