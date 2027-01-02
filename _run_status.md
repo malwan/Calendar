@@ -1,8 +1,10 @@
 # Calendar Export — Last Run Status
 
-- **Timestamp:** 2027-01-01 03:05:53
+- **Timestamp:** 2027-01-02 03:06:25
 - **Sheets processed:** July-Dec 2026, Jan-June 2027, July-Dec 2027, Jan-June 2028, July-Dec 2028
-- **Status:** 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+- **Status:** NEW PROVIDER(S) DISCOVERED: Hanarahan + 2 LONG CALL WEEKEND ROW ISSUE(S) — see _HEADER_ALERTS.txt
+
+> 🆕 **New provider discovered:** Hanarahan — first seen 2027-01-02 ([Jan-June 2027] column 'Inpatient MD'). Calendar `Hanarahan.ics` generated de novo. If this is a typo, blocklist it in `provider_registry.json`.
 
 ## Header resolution counts
 
@@ -23,9 +25,10 @@
 | Bn-fmlh | 8 |
 | Brochtrup | 272 |
 | Fabry | 446 |
-| Hanrahan | 418 |
+| Hanarahan | 2 |
+| Hanrahan | 421 |
 | Ik-fmlh | 8 |
-| Iqbal | 488 |
+| Iqbal | 483 |
 | Janus | 403 |
 | Js-fmlh | 8 |
 | Kashyap | 486 |
@@ -67,6 +70,7 @@ hardcoded provider (own .ics + master inclusion).
 |---|---|---|---|
 | Ab-fmlh | *(not linked)* | 2027-03-22 | Jan-June 2027 / APP 7 AM |
 | Bn-fmlh | *(not linked)* | 2027-05-10 | Jan-June 2027 / APP 7 AM |
+| Hanarahan | *(not linked)* | 2027-01-02 | Jan-June 2027 / Inpatient MD |
 | Ik-fmlh | *(not linked)* | 2027-04-26 | Jan-June 2027 / APP 7 AM |
 | Js-fmlh | *(not linked)* | 2027-03-29 | Jan-June 2027 / APP 7 AM |
 | Ko-fmlh | *(not linked)* | 2027-06-01 | Jan-June 2027 / APP 7 AM |
